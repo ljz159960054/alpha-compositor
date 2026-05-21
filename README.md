@@ -1,2 +1,1 @@
-# alpha-compositor
-Blend 2–3 images with alpha channels into a single RGBA composite using Python.
+此仓库为 AI 辅助编写的 Alpha 通道图片混合工具，内含核心逻辑与运行说明。
